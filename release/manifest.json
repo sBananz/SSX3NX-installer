@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "builds": [
     {
       "edition": "PAL (European) release",
@@ -7,7 +7,7 @@
       "xbe_sha1": "ba876cc11ad38650eac9831b1c7f8c4dbf7c5ba9",
       "xbe_size": 3428352,
       "nro": "SSX3NX.nro",
-      "nro_sha256": "0e0af5087a6ee2e6e3ccddab36b5859857e2c413789a9fa74ca6da9e09067b0c",
+      "nro_sha256": "7d2451353f5eb7bafd5dd36f842adf6df1c35000521906d1234924e9e238f9b8",
       "settings": "SSX 3 env.txt"
     }
   ]
